@@ -1,8 +1,23 @@
-# Automation Crew
+<p align="center">
+  <img src=".claude-plugin/icon.png" alt="Automation Crew" width="140">
+</p>
+
+<h1 align="center">Automation Crew</h1>
+
+<p align="center">
+  <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugin-blueviolet" alt="Claude Code plugin"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow" alt="License: MIT"></a>
+  <a href=".claude-plugin/plugin.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FOlegZhidkov%2Fautomation-crew%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version&color=blue" alt="Version"></a>
+</p>
 
 Automation Crew gives you a team of AI agents that plan, build, run and review your test automation. The team does the work; you make the decisions, including scope, tools and what gets pushed. Secrets stay out of your repository, unreviewed code isn't pushed, and a failing test is never bent to pass. You can stop or change course at any time, or let the team handle small things without asking.
 
 ## Workflow for a new project
+
+Start → discovery → proposal → tools → architecture → setup → build in small batches → review → record and report → push → maintenance. You approve each step that matters.
+
+<details>
+<summary><b>All 11 steps in detail</b></summary>
 
 1. **Start.** Open Claude Code in an empty automation repository and ask in plain words to start a QA automation project, saying where the app is.
 
@@ -26,6 +41,8 @@ Automation Crew gives you a team of AI agents that plan, build, run and review y
 
 11. **Maintenance.** App changes, flaky tests and coverage gaps are raised with you for a decision. Changes to scope return to step 3.
 
+</details>
+
 ## How it works
 
 You work with the **Orchestrator**. It is the Claude Code session you talk to, and it runs the project for you, like a QA lead:
@@ -38,6 +55,16 @@ You work with the **Orchestrator**. It is the Claude Code session you talk to, a
 - Reports progress and results, supported by evidence.
 
 It never writes or changes test code itself. That is the team's job.
+
+```mermaid
+flowchart LR
+    You(["👤 You<br/>decisions"]) <--> O["🧭 Orchestrator<br/>runs the project"]
+    O --> P["🗺️ Planner<br/>plan and scenarios"]
+    O --> E["🛠️ Automation Engineer<br/>builds and runs tests"]
+    O --> R["🔍 Reviewer<br/>checks every change"]
+    O --> F["🩺 Failure Analyzer<br/>why a run failed"]
+    O --> K[("📁 project-knowledge/<br/>records")]
+```
 
 Automation Crew isn't tied to a language or test framework. You choose the stack, for example Playwright with TypeScript, Selenium with Java or pytest, and the team works in it.
 
