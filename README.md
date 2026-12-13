@@ -7,7 +7,7 @@
 <p align="center">
   <a href="https://code.claude.com/docs/en/plugins"><img src="https://img.shields.io/badge/Claude%20Code-plugin-blueviolet" alt="Claude Code plugin"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-yellow" alt="License: MIT"></a>
-  <a href=".claude-plugin/plugin.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FOlegZhidkov%2Fautomation-crew%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version&color=blue" alt="Version"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FOlegZhidkov%2Fautomation-crew%2Fmain%2F.claude-plugin%2Fplugin.json&query=%24.version&label=version&color=blue" alt="Version"></a>
 </p>
 
 Automation Crew gives you a team of AI agents that plan, build, run and review your test automation. The team does the work; you make the decisions, including scope, tools and what gets pushed. Secrets stay out of your repository, unreviewed code isn't pushed, and a failing test is never bent to pass. You can stop or change course at any time, or let the team handle small things without asking.
