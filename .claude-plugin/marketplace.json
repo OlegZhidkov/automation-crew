@@ -1,0 +1,16 @@
+{
+  "name": "automation-crew",
+  "owner": {
+    "name": "Oleg Zhidkov"
+  },
+  "metadata": {
+    "description": "Automation Crew: a QA automation plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "automation-crew",
+      "source": "./",
+      "description": "A reusable QA automation foundation with orchestration and specialist agents."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "automation-crew",
+  "displayName": "Automation Crew",
+  "version": "0.1.0",
+  "description": "A reusable QA automation foundation with orchestration and specialist agents.",
+  "license": "MIT",
+  "author": {
+    "name": "Oleg Zhidkov"
+  },
+  "network": {
+    "hosts": []
+  }
+}

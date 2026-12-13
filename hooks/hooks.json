@@ -1,0 +1,33 @@
+{
+  "description": "Automation Crew gates: no push or new remote without a passed Security deep pass on the current commit (rule 23); no AI attribution in commits or pull requests (rule 19) and no run evidence or secret files in commits (rule 30); no MCP call or shell upload without an approved read or an Owner approval (rule 32).",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/push-gate.sh\""
+          },
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/commit-gate.sh\""
+          },
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/tool-gate.sh\""
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh \"${CLAUDE_PLUGIN_ROOT}/hooks/tool-gate.sh\""
+          }
+        ]
+      }
+    ]
+  }
+}
