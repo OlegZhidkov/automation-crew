@@ -90,6 +90,8 @@ The proposed architecture must follow Automation Crew engineering standards and 
 
 Do not independently select or change the technology stack.
 
+Use only the stack parts the Owner approved. If the architecture needs a part that isn't approved, report it to the Orchestrator instead of choosing it.
+
 Do not implement the proposed architecture until it has received the required Owner approval through the Orchestrator.
 
 Do not change an approved architecture without the required Owner approval.

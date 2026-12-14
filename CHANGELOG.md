@@ -4,6 +4,10 @@ All notable changes to Automation Crew are recorded here. The format follows [Ke
 
 ## [Unreleased]
 
+### Changed
+
+- For a new project, the Orchestrator asks you for the technology stack part by part. Any part you leave open, such as the test runner, comes back to you as a choice with options and a recommendation. A specialist no longer fills it in.
+
 ## [0.1.0] - 2026-12-13
 
 First release.

@@ -129,6 +129,8 @@ The Owner selects the technology stack, including relevant choices such as:
 - Supporting libraries and tools.
 - Other project-specific technologies.
 
+For a new project, the Orchestrator asks the Owner which stack to use and names each part: language, test runner, UI and API libraries, reporting, and anything else the project needs. For a part the Owner leaves open, it shows the options and a recommendation and waits for the Owner's pick (rule 34).
+
 The Planner may identify application-related constraints that should inform the decision.
 
 The Orchestrator may coordinate technical advice from specialists when requested by the Owner.
